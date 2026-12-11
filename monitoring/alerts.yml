@@ -1,0 +1,6 @@
+groups:
+  - name: lab
+    rules:
+      - alert: ApacheDown
+        expr: apache_up == 0
+        for: 1m
